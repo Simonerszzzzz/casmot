@@ -12,7 +12,8 @@
     <nav class="navbar">
         <div class="container">
             <div class="navbar-brand">
-                <h1>SLIDE PH</h1>
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='100' fill='%23000'/%3E%3Ctext x='100' y='120' font-family='Arial, sans-serif' font-size='60' font-weight='bold' font-style='italic' fill='white' text-anchor='middle' letter-spacing='2'%3ESLIDE PH%3C/text%3E%3C/svg%3E" alt="SLIDE PH Logo" class="navbar-logo">
+                <span class="navbar-text">SLIDE PH</span>
             </div>
             <ul class="nav-menu">
                 <li><a href="#home">Home</a></li>
@@ -26,14 +27,18 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
+        <div class="hero-background"></div>
         <div class="hero-content">
             <div class="hero-logo-container">
-                <div class="hero-logo">
-                    <h2 class="logo-text">SLIDE PH</h2>
-                    <p class="logo-subtitle">Scouting Items | Apparel & Accessories | Collectibles</p>
+                <div class="hero-logo-circle">
+                    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' class="hero-logo-svg">
+                        <circle cx='100' cy='100' r='100' fill='%23000'/>
+                        <text x='100' y='125' font-family='Arial, sans-serif' font-size='70' font-weight='bold' font-style='italic' fill='white' text-anchor='middle' letter-spacing='1'>SLIDE PH</text>
+                    </svg>
                 </div>
+                <p class="logo-subtitle">Scouting Items | Apparel & Accessories | Collectibles</p>
             </div>
-            <button class="btn btn-primary btn-lg" onclick="document.getElementById('products').scrollIntoView()">Shop Now</button>
+            <button class="btn btn-primary btn-lg" onclick="document.getElementById('products').scrollIntoView()">Explore Collection</button>
         </div>
     </section>
 
